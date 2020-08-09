@@ -2,4 +2,4 @@
 
 ## Home Assistant
 
-To use PIIR from Home Assistant follow this guide for [Home Assistant](Home Assistant).
+To use PIIR from Home Assistant follow this guide for [[Home Assistant]].
