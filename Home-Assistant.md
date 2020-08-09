@@ -36,7 +36,7 @@ To activate PIIR transmission from Home Assistant you need to have a UI-componen
 
 Such a configuration will generate an UI-component like this within Home Assistant:
 
-![](https://www.crowdsupply.com/img/9468/remote-ui_png_project-body.jpg)
+[[images/homeassistant.png]]
 
 When climate component state changes then PIIR needs to be activated by a Home Assistant configuration like this:
 
