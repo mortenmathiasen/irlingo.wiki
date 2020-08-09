@@ -34,6 +34,8 @@ To activate PIIR transmission from Home Assistant you need to have a UI-componen
         swing_mode_command_topic: "hvac/swing/set"
         precision: 1.0
 
+Such a configuration will generate an UI-component like this within Home Assistant:
+
 ![](https://www.crowdsupply.com/img/9468/remote-ui_png_project-body.jpg)
 
 When climate component state changes then PIIR needs to be activated by a Home Assistant configuration like this:
