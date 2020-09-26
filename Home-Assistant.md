@@ -2,7 +2,7 @@
 
 [Home assistant](https://www.home-assistant.io/) is an open source and free home control system running on more platforms. The nice looking user interface can remote control devices using [PIIR](https://github.com/mortenmathiasen/piir).
 
-To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [Home assistant](https://www.home-assistant.io/) you need to have an user interface component that will trigger [PIIR](https://github.com/mortenmathiasen/piir). You can use a [Home assistant](https://www.home-assistant.io/) configuration for a [MQTT](https://mqtt.org/) enabled [Climate component](https://www.home-assistant.io/integrations/climate.mqtt/):
+To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [Home assistant](https://www.home-assistant.io/) you need to have a user interface card that will trigger [PIIR](https://github.com/mortenmathiasen/piir). You can use a [Home assistant](https://www.home-assistant.io/) configuration for a [MQTT](https://mqtt.org/) enabled [Climate card](https://www.home-assistant.io/integrations/climate.mqtt/):
 
     climate:
       - platform: mqtt
@@ -36,11 +36,11 @@ To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [H
         swing_mode_command_topic: "hvac/swing/set"
         precision: 1.0
 
-Such a configuration will generate a component like this within [Home assistant](https://www.home-assistant.io/):
+Such a configuration will generate a card like this within [Home assistant](https://www.home-assistant.io/):
 
 [[images/homeassistant.png]]
 
-When climate component state changes then [PIIR](https://github.com/mortenmathiasen/piir) needs to be activated by a [Home assistant](https://www.home-assistant.io/). Use a configuration like this:
+When climate card state changes then [PIIR](https://github.com/mortenmathiasen/piir) will be called from [Home assistant](https://www.home-assistant.io/) by an [automation trigger](https://www.home-assistant.io/docs/automation/trigger/):
 
     automation:
       - alias: run_set_ac
