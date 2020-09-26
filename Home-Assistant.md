@@ -36,7 +36,7 @@ To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [H
         swing_mode_command_topic: "hvac/swing/set"
         precision: 1.0
 
-Such a configuration will generate a component like this within Home Assistant:
+Such a configuration will generate a component like this within [Home assistant](https://www.home-assistant.io/):
 
 [[images/homeassistant.png]]
 
