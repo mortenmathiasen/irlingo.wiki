@@ -36,11 +36,11 @@ To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [H
         swing_mode_command_topic: "hvac/swing/set"
         precision: 1.0
 
-Such a configuration will generate an UI-component like this within Home Assistant:
+Such a configuration will generate a component like this within Home Assistant:
 
 [[images/homeassistant.png]]
 
-When climate component state changes then PIIR needs to be activated by a Home Assistant configuration like this:
+When climate component state changes then [PIIR](https://github.com/mortenmathiasen/piir) needs to be activated by a [Home assistant](https://www.home-assistant.io/). Use a configuration like this:
 
     automation:
       - alias: run_set_ac
@@ -53,4 +53,4 @@ When climate component state changes then PIIR needs to be activated by a Home A
     shell_command:
       send_ac_state: "sudo piir --remote hvac_panasonic --feature temperature={{ state_attr('climate.HVAC', 'temperature') }} --feature mode={{ 'HEAT' if is_state('climate.HVAC','heat') else 'COOL' if is_state('climate.HVAC', 'cool') else 'FAN' if is_state('climate.HVAC', 'fan_only') else 'AUTO' if is_state('climate.HVAC', 'auto') else 'OFF' }} --feature option={{ 'QUIET' if is_state_attr('climate.HVAC', 'fan_modes', 'quiet') else 'POWERFUL' if is_state_attr('climate.HVAC', 'fan_modes', 'powerful') else 'AUTO' }} --feature fan={{ 'AUTO' 'POWERFUL' if is_state_attr('climate.HVAC', 'fan_modes', 'powerful') else 'QUIET' if is_state_attr('climate.HVAC', 'fan_modes', 'quiet') else 'VERYFAST' if is_state_attr('climate.HVAC', 'fan_modes', 'very fast') else 'FAST' if is_state_attr('climate.HVAC', 'fan_modes', 'fast') else 'MEDIUM' if is_state_attr('climate.HVAC', 'fan_modes', 'medium') else 'SLOW' if is_state_attr('climate.HVAC', 'fan_modes', 'slow') else 'VERYSLOW' if is_state_attr('climate.HVAC', 'fan_modes', 'very slow') else 'AUTO' }} --feature updown={{ 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'vertical') else 'HIGH' }} --feature leftright={{ 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'horisontial') else 'MIDDLE' }}"
 
-Now PIIR will be called to send a IR command each time climate component state changes within Home Assistant.
+Now [PIIR](https://github.com/mortenmathiasen/piir) will be called to send an IR command each time climate component state changes within [Home assistant](https://www.home-assistant.io/).
