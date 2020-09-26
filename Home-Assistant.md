@@ -1,4 +1,6 @@
-Home assistant
+# Home assistant
+
+[Home assistant ](https://www.home-assistant.io/) is an open source and free home control system running on more platforms. The nice looking user interface can remote control devices using PIIR.
 
 To activate PIIR transmission from Home Assistant you need to have a UI-component that trigger PIIR, e.g. by a Home Assistant configuration for a MQTT enabled Climate UI-component:
 
