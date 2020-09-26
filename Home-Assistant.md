@@ -2,7 +2,7 @@
 
 [Home assistant](https://www.home-assistant.io/) is an open source and free home control system running on more platforms. The nice looking user interface can remote control devices using [PIIR](https://github.com/mortenmathiasen/piir).
 
-To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [Home assistant](https://www.home-assistant.io/) you need to have an user interface component that will trigger [PIIR](https://github.com/mortenmathiasen/piir). You can use a [Home assistant](https://www.home-assistant.io/) configuration for a [MQTT](https://mqtt.org/) enabled Climate component:
+To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [Home assistant](https://www.home-assistant.io/) you need to have an user interface component that will trigger [PIIR](https://github.com/mortenmathiasen/piir). You can use a [Home assistant](https://www.home-assistant.io/) configuration for a [MQTT](https://mqtt.org/) enabled [Climate component](https://www.home-assistant.io/integrations/climate.mqtt/):
 
     climate:
       - platform: mqtt
