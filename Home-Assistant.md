@@ -1,6 +1,6 @@
 # Home assistant
 
-[Home assistant](https://www.home-assistant.io/) is an open source and free home control system running on more platforms, e.g. [Raspberry PI](https://www.raspberrypi.org/). The nice looking user interface can remote control devices using [PIIR](https://github.com/mortenmathiasen/piir). To control [PIIR](https://github.com/mortenmathiasen/piir) from [Home assistant](https://www.home-assistant.io/) you need to configure a user interface card within [Home assistant](https://www.home-assistant.io/).
+[Home assistant](https://www.home-assistant.io/) is an open source and free home control system running on more platforms, e.g. [Raspberry PI](https://www.raspberrypi.org/). It provides nice looking web and mobile app frontends which can remote control devices using [PIIR](https://github.com/mortenmathiasen/piir). To use [PIIR](https://github.com/mortenmathiasen/piir) from within [Home assistant](https://www.home-assistant.io/) you need to configure a user interface and automation within [Home assistant](https://www.home-assistant.io/).
 
 For climate control you can configure a [MQTT](https://mqtt.org/) enabled [Climate card](https://www.home-assistant.io/integrations/climate.mqtt/):
 
