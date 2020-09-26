@@ -36,11 +36,11 @@ To activate [PIIR](https://github.com/mortenmathiasen/piir) transmission from [H
         swing_mode_command_topic: "hvac/swing/set"
         precision: 1.0
 
-Such a configuration will generate a card like this within [Home assistant](https://www.home-assistant.io/):
+Such a configuration will generate a card like this within [Home assistant](https://www.home-assistant.io/) user interface:
 
 [[images/homeassistant.png]]
 
-When climate card state changes then [PIIR](https://github.com/mortenmathiasen/piir) will be called from [Home assistant](https://www.home-assistant.io/) by an [automation trigger](https://www.home-assistant.io/docs/automation/trigger/):
+When the user changes card state then [PIIR](https://github.com/mortenmathiasen/piir) will be called from [Home assistant](https://www.home-assistant.io/) by an [automation trigger](https://www.home-assistant.io/docs/automation/trigger/):
 
     automation:
       - alias: run_set_ac
