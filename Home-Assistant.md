@@ -40,7 +40,7 @@ Such a configuration will generate a card like this within [Home assistant](http
 
 [[images/homeassistant.png]]
 
-When the user card state changes then [PIIR](https://github.com/mortenmathiasen/piir) will be called from [Home assistant](https://www.home-assistant.io/) by an [automation trigger](https://www.home-assistant.io/docs/automation/trigger/) like this:
+When the user card state changes then [PIIR](https://github.com/mortenmathiasen/piir) will be called from [Home assistant](https://www.home-assistant.io/) by an [automation trigger](https://www.home-assistant.io/docs/automation/trigger/) which is configured like this:
 
     automation:
       - alias: run_set_ac
