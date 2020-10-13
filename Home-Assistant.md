@@ -51,23 +51,6 @@ When the user card state changes then [PIIR](https://github.com/mortenmathiasen/
           service: shell_command.send_ac_state
 
     shell_command:
-      send_ac_state: "sudo piir --remote hvac_panasonic --feature temperature={{ st\
-ate_attr('climate.HVAC', 'temperature') }} --feature mode={{ 'HEAT' if is_state\
-('climate.HVAC','heat') else 'COOL' if is_state('climate.HVAC', 'cool') else 'F\
-AN' if is_state('climate.HVAC', 'fan_only') else 'AUTO' if is_state('climate.HV\
-AC', 'auto') else 'OFF' }} --feature option={{ 'QUIET' if is_state_attr('climat\
-e.HVAC', 'fan_mode', 'quiet') else 'POWERFUL' if is_state_attr('climate.HVAC', \
-'fan_mode', 'powerful') else 'AUTO' }} --feature fan={{ 'VERYFAST' if is_state_\
-attr('climate.HVAC', 'fan_mode', 'powerful') else 'VERYSLOW' if is_state_attr('\
-climate.HVAC', 'fan_mode', 'quiet') else 'VERYFAST' if is_state_attr('climate.H\
-VAC', 'fan_mode', 'very fast') else 'FAST' if is_state_attr('climate.HVAC', 'fa\
-n_mode', 'fast') else 'MEDIUM' if is_state_attr('climate.HVAC', 'fan_mode', 'me\
-dium') else 'SLOW' if is_state_attr('climate.HVAC', 'fan_mode', 'slow') else 'V\
-ERYSLOW' if is_state_attr('climate.HVAC', 'fan_mode', 'very slow') else 'AUTO' \
-}} --feature updown={{ 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', '\
-auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'vertical') \
-else 'HIGH' }} --feature leftright={{ 'AUTO' if is_state_attr('climate.HVAC', '\
-swing_modes', 'auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes\
-', 'horisontial') else 'MIDDLE' }}"
+      send_ac_state: "sudo piir --remote hvac_panasonic --feature temperature={{ state_attr('climate.HVAC', 'temperature') }} --feature mode={{ 'HEAT' if is_state('climate.HVAC','heat') else 'COOL' if is_state('climate.HVAC', 'cool') else 'FAN' if is_state('climate.HVAC', 'fan_only') else 'AUTO' if is_state('climate.HVAC', 'auto') else 'OFF' }} --feature option={{ 'QUIET' if is_state_attr('climate.HVAC', 'fan_mode', 'quiet') else 'POWERFUL' if is_state_attr('climate.HVAC', 'fan_mode', 'powerful') else 'AUTO' }} --feature fan={{ 'VERYFAST' if is_state_attr('climate.HVAC', 'fan_mode', 'powerful') else 'VERYSLOW' if is_state_attr('climate.HVAC', 'fan_mode', 'quiet') else 'VERYFAST' if is_state_attr('climate.HVAC', 'fan_mode', 'very fast') else 'FAST' if is_state_attr('climate.HVAC', 'fan_mode', 'fast') else 'MEDIUM' if is_state_attr('climate.HVAC', 'fan_mode', 'medium') else 'SLOW' if is_state_attr('climate.HVAC', 'fan_mode', 'slow') else 'VERYSLOW' if is_state_attr('climate.HVAC', 'fan_mode', 'very slow') else 'AUTO' }} --feature updown={{ 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'vertical') else 'HIGH' }} --feature leftright={{ 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'auto') else 'AUTO' if is_state_attr('climate.HVAC', 'swing_modes', 'horisontial') else 'MIDDLE' }}"
 
 Now your climate device is remote controlled by [PIIR](https://github.com/mortenmathiasen/piir) when users alter climate state within the web and mobile app frontends of [Home assistant](https://www.home-assistant.io/).
