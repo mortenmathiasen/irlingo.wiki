@@ -2,7 +2,7 @@
 
 [Home assistant](https://www.home-assistant.io/) is an open source home control system running on more platforms, e.g. [Raspberry PI](https://www.raspberrypi.org/). It provides nice looking web and mobile app frontends to remote control IR enabled devices using [PIIR](https://github.com/mortenmathiasen/piir). To use [PIIR](https://github.com/mortenmathiasen/piir) from within [Home assistant](https://www.home-assistant.io/) you need to configure user interface and automation.
 
-Home Assistant [installation](https://www.home-assistant.io/installation/) comes with or without [Docker containers](https://www.docker.com/). With Docker the installation is called Hassio, otherwise Home Assistant Core. The Home Assistant Core version is configured by following this [guide](https://www.home-assistant.io/getting-started/configuration/). For the Hassio version follow this [guide](https://www.home-assistant.io/docs/configuration/).
+Home Assistant [installation](https://www.home-assistant.io/installation/) comes with or without [Docker containers](https://www.docker.com/). With Docker the installation is called Hassio, otherwise Home Assistant Core. The Home Assistant Core version is configured by following this [guide](https://www.home-assistant.io/docs/configuration/). For the Hassio version follow this [guide](https://www.home-assistant.io/getting-started/configuration/).
 
 For climate control using [PIIR](https://github.com/mortenmathiasen/piir) you can add a [MQTT](https://mqtt.org/) enabled [Climate card](https://www.home-assistant.io/integrations/climate.mqtt/):
 
