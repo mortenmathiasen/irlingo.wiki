@@ -4,7 +4,7 @@
 
 Home Assistant [installation](https://www.home-assistant.io/installation/) comes with or without [Docker containers](https://www.docker.com/). With Docker the installation is called Hassio, otherwise Home Assistant Core. The Home Assistant Core version is configured by following this [guide](https://www.home-assistant.io/getting-started/configuration/). For the Hassio version follow this [guide](https://www.home-assistant.io/docs/configuration/).
 
-For climate control you can add a [MQTT](https://mqtt.org/) enabled [Climate card](https://www.home-assistant.io/integrations/climate.mqtt/):
+For climate control using [PIIR](https://github.com/mortenmathiasen/piir) you can add a [MQTT](https://mqtt.org/) enabled [Climate card](https://www.home-assistant.io/integrations/climate.mqtt/):
 
     climate:
       - platform: mqtt
