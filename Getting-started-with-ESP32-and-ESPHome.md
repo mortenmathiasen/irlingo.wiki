@@ -34,7 +34,7 @@ See [Connecting an IR LED](https://github.com/mortenmathiasen/irlingo/blob/maste
 
 Look for your device in [conf/remotes](https://github.com/mortenmathiasen/irlingo/tree/master/conf/remotes), one folder per manufacturer. On GitHub you can press `t` and type a model name.
 
-- Air conditioners made for irlingo: `panasonic/hvac_panasonic`, `nibe/hvac_nibe`, `carrier/hvac_carrier_nqv`.
+- Air conditioners and heat pumps: 47 remotes named `hvac_*`, e.g. `panasonic/hvac_panasonic`, `daikin/hvac_daikin`, `mitsubishi/hvac_mitsubishi_fd`. See [[Supported air conditioners]].
 - TVs, amplifiers, projectors and so on, converted from the LIRC database: e.g. `sony/RM-ED011`, `epson/ELPST12`.
 
 Open the JSON file and look at `"features"` to see the key names and settings, e.g. `KEY_POWER`, `KEY_VOLUMEUP`, or `mode`, `temperature` and `fan` for an air conditioner.

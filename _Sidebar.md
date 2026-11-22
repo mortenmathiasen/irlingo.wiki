@@ -5,6 +5,7 @@
 - [[Raspberry Pi|Getting started with Raspberry Pi]]
 
 **Use cases**
+- [[Supported air conditioners]]
 - [[A/C thermostat|Air conditioner thermostat in Home Assistant]]
 - [[Pre-heat the summer house|Pre-heat the summer house]]
 - [[TV, projector, amplifier|TV projector and amplifier buttons]]

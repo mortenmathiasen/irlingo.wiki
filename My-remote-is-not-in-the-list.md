@@ -36,9 +36,9 @@ The result has one feature, `key`, with a value per button. It sends exactly wha
 
 Details: [Deriving a remote from recorded codes](https://github.com/mortenmathiasen/irlingo/blob/master/doc/remotes.md#deriving-a-remote-from-recorded-codes).
 
-## Step 4: Air conditioners known by arduino-heatpumpir
+## Step 4: Air conditioners
 
-The [arduino-heatpumpir](https://github.com/ToniA/arduino-heatpumpir) library knows 46 air conditioner and heat pump models (Daikin, Mitsubishi, Fujitsu, Gree, Toshiba and more). irlingo can turn them into remotes without recording anything. See [Air conditioners supported by arduino-heatpumpir](https://github.com/mortenmathiasen/irlingo/blob/master/doc/remotes.md#air-conditioners-supported-by-arduino-heatpumpir).
+irlingo already has a remote for each of the 46 air conditioner and heat pump models of the [arduino-heatpumpir](https://github.com/ToniA/arduino-heatpumpir) library, plus its own Panasonic remote. Check [[Supported air conditioners]] before recording anything. Many brands use a protocol of Gree, Midea or the generic ZH/LT-01 remote, so try those too.
 
 ## Step 5: Use your own remote file
 

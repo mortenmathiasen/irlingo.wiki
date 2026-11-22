@@ -8,12 +8,18 @@ This is what irlingo was originally built for: a Panasonic air conditioner in a 
 
 ## Step 1: Find the remote
 
-| Your air conditioner | irlingo remote |
-|----------------------|----------------|
+irlingo has 47 air conditioner and heat pump remotes, for Daikin, Mitsubishi Electric, Mitsubishi Heavy, Fujitsu, Gree, Panasonic, Samsung, Toshiba, Hitachi, Midea, Hisense, Sharp, Nibe, Carrier and more. Find yours in [[Supported air conditioners]].
+
+| Example | irlingo remote |
+|---------|----------------|
 | Panasonic (e.g. JKE models) | `panasonic/hvac_panasonic` |
+| Daikin with remote ARC452A1 | `daikin/hvac_daikin` |
+| Mitsubishi Electric MSZ FD / FH series | `mitsubishi/hvac_mitsubishi_fd` |
+| Fujitsu Nocria (remote AR-PZ2) | `fujitsu/hvac_fujitsu_awyz` |
 | Nibe air-to-air heat pump | `nibe/hvac_nibe` |
-| Carrier NQV | `carrier/hvac_carrier_nqv` |
-| Another brand | derive a remote, see [[My remote is not in the list]] |
+| Not in the list | derive a remote, see [[My remote is not in the list]] |
+
+The remotes besides Panasonic, Nibe and Carrier NQV were added after irlingo 3.2.1. Until the next release, use `github://mortenmathiasen/irlingo@master` as the `source` in `external_components`.
 
 ## Step 2: Add the remote and a climate entity
 
@@ -55,7 +61,21 @@ climate:
 
 ## Step 4: Remotes with a power feature
 
-The Nibe and Carrier remotes switch on and off with a separate `power` feature. Map the modes explicitly:
+All remotes except `hvac_panasonic` switch on and off with a separate `power` feature. The climate entity handles that by itself: `off` sends `power: OFF`, and the other modes send `power: ON`. So a Daikin needs no more than this:
+
+```yaml
+irlingo:
+  - id: aircon
+    remote: daikin/hvac_daikin
+
+climate:
+  - platform: irlingo
+    remote_id: aircon
+    name: Living room air conditioner
+    fixed: {vertical: AUTO, horizontal: AUTO}
+```
+
+To offer only some modes, or send other settings with a mode, map them explicitly:
 
 ```yaml
 irlingo:

@@ -1,6 +1,6 @@
 # Welcome to the irlingo wiki
 
-**irlingo** (formerly PIIR) sends infrared signals the way a remote control does. It runs on an **ESP32 with ESPHome** or on a **Raspberry Pi**. It ships with more than 3,000 ready-made remotes from over 550 manufacturers, including long air conditioner codes.
+**irlingo** (formerly PIIR) sends infrared signals the way a remote control does. It runs on an **ESP32 with ESPHome** or on a **Raspberry Pi**. It ships with more than 3,000 ready-made remotes from over 550 manufacturers, including 47 air conditioner and heat pump remotes.
 
 This wiki has step-by-step guides and worked examples. The [reference documentation](https://github.com/mortenmathiasen/irlingo/blob/master/doc/README.md) in the repository describes every option in detail.
 
@@ -17,6 +17,7 @@ This wiki has step-by-step guides and worked examples. The [reference documentat
 
 | Use case | Platform |
 |----------|----------|
+| [[Supported air conditioners]]: 47 remotes for Daikin, Mitsubishi, Fujitsu, Gree, Panasonic, Samsung, Toshiba and more | both |
 | [[Air conditioner thermostat in Home Assistant]] | ESP32 |
 | [[Pre-heat the summer house]] | ESP32 or Pi |
 | [[TV projector and amplifier buttons]] | ESP32 |
