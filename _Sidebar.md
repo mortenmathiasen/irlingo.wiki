@@ -17,4 +17,6 @@
 **Reference**
 - [Documentation](https://github.com/mortenmathiasen/irlingo/blob/master/doc/README.md)
 - [Troubleshooting](https://github.com/mortenmathiasen/irlingo/blob/master/doc/troubleshooting.md)
+- [API reference](https://mortenmathiasen.github.io/irlingo/)
+- [Development](https://github.com/mortenmathiasen/irlingo/blob/master/doc/development.md)
 - [[Legacy MQTT setup|Home Assistant]]
