@@ -2,7 +2,7 @@
 
 irlingo has **47 air conditioner and heat pump remotes**, all named `hvac_*`. Use them with the ESPHome climate entity (see [[Air conditioner thermostat in Home Assistant]]) or with the `irlingo` command on a Raspberry Pi.
 
-> **Version:** the 44 remotes marked *heatpumpir* below were added after irlingo 3.2.1. Until the next release, use `source: github://mortenmathiasen/irlingo@master` in ESPHome. On a Raspberry Pi, copy the JSON file from [conf/remotes](https://github.com/mortenmathiasen/irlingo/tree/master/conf/remotes) and give its path to `--remote`.
+> **Version:** the 44 remotes marked *heatpumpir* below need irlingo 3.3.0 or newer: `source: github://mortenmathiasen/irlingo@v3.3.0` in ESPHome, or the 3.3.0 package on a Raspberry Pi.
 
 ## How to choose
 

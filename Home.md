@@ -1,13 +1,22 @@
 # Welcome to the irlingo wiki
 
-**irlingo** (formerly PIIR) sends infrared signals the way a remote control does. It runs on an **ESP32 with ESPHome** or on a **Raspberry Pi**. It ships with more than 3,000 ready-made remotes from over 550 manufacturers, including 47 air conditioner and heat pump remotes.
+**irlingo** (formerly PIIR) sends infrared signals the way a remote control does. It runs on **ESPHome microcontrollers** (ESP32 and others) or on a **Raspberry Pi**. It ships with more than 3,000 ready-made remotes from over 550 manufacturers, including 47 air conditioner and heat pump remotes.
+
+## Latest release: irlingo 3.3.0
+
+- **47 air conditioner and heat pump remotes**, 44 of them new: Daikin, Mitsubishi Electric and Mitsubishi Heavy, Fujitsu, Gree, Panasonic, Samsung, Toshiba, Hitachi, Midea, Hisense, Sharp, AUX, the generic ZH/LT-01 remote and more. They work in the ESPHome climate entity without configuration. See [[Supported air conditioners]].
+- **More ESPHome chips**: besides the ESP32, the component compiles for the ESP32-S3, -C3, -C6, ESP8266 and RP2040, checked by CI. Only the classic ESP32 is tested on hardware so far, so please [report](https://github.com/mortenmathiasen/irlingo/issues) how other chips work.
+- **The release packages** for Raspberry Pi contain all 47 air conditioner remotes.
+
+Upgrade: in ESPHome, change `@v3.2.1` to `@v3.3.0` in `external_components`. On a Raspberry Pi, install the new package. Downloads and checksums: [irlingo 3.3.0](https://github.com/mortenmathiasen/irlingo/releases/tag/v3.3.0).
 
 This wiki has step-by-step guides and worked examples. The [reference documentation](https://github.com/mortenmathiasen/irlingo/blob/master/doc/README.md) in the repository describes every option in detail.
 
 ## 1. Choose your platform
 
-| | ESP32 + ESPHome | Raspberry Pi |
+| | ESPHome microcontroller | Raspberry Pi |
 |-|-----------------|--------------|
+| Chips | ESP32 (tested); ESP32-S3, -C3, -C6, RP2040, ESP8266 (compile, not yet tested) | every Raspberry Pi, from Pi 1 and Zero to Pi 5 |
 | Best for | Home Assistant users who want entities without scripting | Scripts, cron, Node-RED, SSH, Home Assistant via `shell_command` |
 | Hardware cost | about €7–10 (board + IR LED circuit) | a Pi + the same IR LED circuit |
 | What you get | Buttons and climate (thermostat) entities in Home Assistant | An `irlingo` command you can call from anything |

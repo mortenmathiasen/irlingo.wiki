@@ -6,13 +6,30 @@ This guide takes you from parts on the table to an IR remote in Home Assistant. 
 
 | Part | Example | Approx. price |
 |------|---------|---------------|
-| ESP32 dev board (classic ESP32) | ESP32-DevKitC, "ESP32 WROOM-32" boards | €4–8 |
+| ESP32 dev board (classic ESP32), see *Which chip?* below | ESP32-DevKitC, "ESP32 WROOM-32" boards | €4–8 |
 | IR LED, 940 nm | Vishay TSAL6200 (wide beam) or TSAL6100 (narrow, longer range) | €0.30–0.70 |
 | NPN transistor | BC337-40 or 2N2222A | €0.10–0.40 |
 | Resistors | 33 Ω (LED) and 1 kΩ (transistor base) | €0.10–0.30 |
 | USB cable and charger | most people already have one | – |
 
 Total: roughly **€7–10**, depending on where you buy.
+
+### Which chip?
+
+irlingo uses ESPHome's `remote_transmitter`, so it builds for several chips. The classic ESP32 is the safe choice; the others compile in irlingo's CI but have not been tested on hardware yet (since irlingo 3.3.0).
+
+| Chip | Example board | Status | Transmitter pin | RAM used by the test build |
+|------|---------------|--------|-----------------|----------------------------|
+| ESP32 | ESP32-DevKitC | tested | `GPIO4` | 13% |
+| ESP32-S3 | ESP32-S3-DevKitC-1 | compiles | `GPIO4` | 16% |
+| ESP32-C3 | ESP32-C3-DevKitM-1 | compiles | `GPIO4` | 17% |
+| ESP32-C6 | ESP32-C6-DevKitC-1 | compiles | `GPIO18` | 13% |
+| RP2040 | Raspberry Pi Pico W | compiles | `GPIO4` | 29% |
+| ESP8266 | Wemos D1 mini | compiles; little memory | `GPIO4` (`D2`) | 57% |
+
+Each remote also takes about 1.4 times its file size in RAM when the device starts, e.g. 16 KB for `hvac_panasonic`. The ESP32 family has room for many remotes; the ESP8266 only for one small remote, so prefer an ESP32. Pins to avoid and the 5 V pin of each chip: [ESP32 and other ESPHome chips](https://github.com/mortenmathiasen/irlingo/blob/master/doc/hardware.md#esp32-and-other-esphome-chips). The chip settings for the YAML: [Supported chips](https://github.com/mortenmathiasen/irlingo/blob/master/doc/esphome.md#supported-chips).
+
+Using another chip than the classic ESP32? Replace the `esp32:` block in step 4 with your chip's, and use its transmitter pin.
 
 ## Step 2: Build the IR LED circuit
 
@@ -64,7 +81,7 @@ wifi:
   password: !secret wifi_password
 
 external_components:
-  - source: github://mortenmathiasen/irlingo@v3.2.1
+  - source: github://mortenmathiasen/irlingo@v3.3.0
     components: [irlingo]
 
 remote_transmitter:

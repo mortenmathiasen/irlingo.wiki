@@ -19,7 +19,7 @@ irlingo has 47 air conditioner and heat pump remotes, for Daikin, Mitsubishi Ele
 | Nibe air-to-air heat pump | `nibe/hvac_nibe` |
 | Not in the list | derive a remote, see [[My remote is not in the list]] |
 
-The remotes besides Panasonic, Nibe and Carrier NQV were added after irlingo 3.2.1. Until the next release, use `github://mortenmathiasen/irlingo@master` as the `source` in `external_components`.
+The remotes besides Panasonic, Nibe and Carrier NQV need irlingo 3.3.0 or newer: `github://mortenmathiasen/irlingo@v3.3.0` in `external_components`.
 
 ## Step 2: Add the remote and a climate entity
 

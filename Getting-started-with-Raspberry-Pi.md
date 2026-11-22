@@ -39,15 +39,17 @@ sudo usermod -aG video $USER
 
 ## Step 3: Install irlingo
 
+> **New in 3.3.0:** the package now includes 47 air conditioner remotes (44 new, for Daikin, Mitsubishi, Fujitsu, Gree, Samsung, Toshiba and more). Upgrading from an older version: install the new package over the old one; nothing needs to be configured again.
+
 Download the package for your Pi from the [releases](https://github.com/mortenmathiasen/irlingo/releases). Run `dpkg --print-architecture`: `arm64` needs `aarch64`, and `armhf` needs `armv6` (works on every Pi) or `armv7`.
 
 ```
-sudo apt install ./irlingo_3.2.1_aarch64.deb
+sudo apt install ./irlingo_3.3.0_aarch64.deb
 ```
 
 ## Step 4: Add the remotes you need
 
-The package contains irlingo's own air conditioner remotes. Add others from the archive of 3,000+ remotes:
+The package contains irlingo's 47 air conditioner and heat pump remotes, e.g. `panasonic/hvac_panasonic`, `daikin/hvac_daikin`, `mitsubishi/hvac_mitsubishi_fd` (see [[Supported air conditioners]]). Add others from the archive of 3,000+ remotes:
 
 ```
 irlingo-remotes available samsung        # search
