@@ -81,7 +81,7 @@ wifi:
   password: !secret wifi_password
 
 external_components:
-  - source: github://mortenmathiasen/irlingo@v3.3.0
+  - source: github://mortenmathiasen/irlingo@v3.3.1
     components: [irlingo]
 
 remote_transmitter:

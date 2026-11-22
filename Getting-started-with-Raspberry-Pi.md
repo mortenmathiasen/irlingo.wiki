@@ -44,7 +44,7 @@ sudo usermod -aG video $USER
 Download the package for your Pi from the [releases](https://github.com/mortenmathiasen/irlingo/releases). Run `dpkg --print-architecture`: `arm64` needs `aarch64`, and `armhf` needs `armv6` (works on every Pi) or `armv7`.
 
 ```
-sudo apt install ./irlingo_3.3.0_aarch64.deb
+sudo apt install ./irlingo_3.3.1_aarch64.deb
 ```
 
 ## Step 4: Add the remotes you need

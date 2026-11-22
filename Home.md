@@ -2,7 +2,16 @@
 
 **irlingo** (formerly PIIR) sends infrared signals the way a remote control does. It runs on **ESPHome microcontrollers** (ESP32 and others) or on a **Raspberry Pi**. It ships with more than 3,000 ready-made remotes from over 550 manufacturers, including 47 air conditioner and heat pump remotes.
 
-## Latest release: irlingo 3.3.0
+## Latest release: irlingo 3.3.1
+
+Documentation only; the code and remotes are those of 3.3.0:
+
+- Examples for the air conditioner remotes with a `power` feature (all except `hvac_panasonic`), e.g. `daikin/hvac_daikin`. See [[Scripts cron and SSH on a Raspberry Pi]].
+- The documentation is brought up to date with 3.3.0's chips and remotes.
+
+Upgrade: in ESPHome, use `@v3.3.1` in `external_components`. On a Raspberry Pi, install the new package. Downloads: [irlingo 3.3.1](https://github.com/mortenmathiasen/irlingo/releases/tag/v3.3.1).
+
+## irlingo 3.3.0
 
 - **47 air conditioner and heat pump remotes**, 44 of them new: Daikin, Mitsubishi Electric and Mitsubishi Heavy, Fujitsu, Gree, Panasonic, Samsung, Toshiba, Hitachi, Midea, Hisense, Sharp, AUX, the generic ZH/LT-01 remote and more. They work in the ESPHome climate entity without configuration. See [[Supported air conditioners]].
 - **More ESPHome chips**: besides the ESP32, the component compiles for the ESP32-S3, -C3, -C6, ESP8266 and RP2040, checked by CI. Only the classic ESP32 is tested on hardware so far, so please [report](https://github.com/mortenmathiasen/irlingo/issues) how other chips work.

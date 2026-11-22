@@ -37,6 +37,14 @@ irlingo -r hvac_panasonic -f mode=HEAT -f temperature="$1" -f option=AUTO -f fan
 ./heat.sh 21
 ```
 
+`hvac_panasonic` switches off with `mode=OFF`. The other air conditioner remotes (see [[Supported air conditioners]]) have a separate `power` feature: give `power=ON` with every setting, and `power=OFF` to switch off. E.g. for a Daikin:
+
+```sh
+irlingo -r daikin/hvac_daikin -f power=ON -f mode=HEAT -f temperature=21 -f fan=AUTO \
+        -f vertical=AUTO -f horizontal=AUTO
+irlingo -r daikin/hvac_daikin -f power=OFF
+```
+
 ## Example 4: Every weekday morning with a systemd timer
 
 ```ini
